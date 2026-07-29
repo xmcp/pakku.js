@@ -231,6 +231,87 @@
         body:not(.i-am-advanced) .advanced:not(.js-show-this) {
             display: none;
         }
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #1e1e2e;
+                color: #cdd6f4;
+            }
+            a {
+                color: #89b4fa;
+                border-bottom-color: #89b4fa;
+            }
+            hr {
+                border-top-color: #45475a;
+            }
+            code {
+                color: #a6e3a1;
+                border-bottom-color: #a6e3a1;
+            }
+            p.warning {
+                color: rgba(205, 214, 244, .75);
+            }
+            p.warning b {
+                color: #f38ba8;
+                border-bottom-color: #cdd6f4;
+            }
+            tr:hover:not(#title) {
+                background-color: #2a2a3e;
+                box-shadow: 0 2px 25px rgba(0,0,0,.5);
+            }
+            td {
+                border-top-color: #45475a;
+            }
+            .list:empty::after {
+                color: rgba(205, 214, 244, .5);
+            }
+            #saved-alert {
+                background-color: #cdd6f4;
+                color: #1e1e2e;
+            }
+            .darkblue, .icon-image {
+                color: #89b4fa;
+            }
+            .img-active {
+                border-color: #a6e3a1;
+            }
+            .img-inactive {
+                border-color: #f38ba8;
+            }
+            #highlighter {
+                color: #a6e3a1;
+            }
+            @keyframes highlight-blink {
+                from {background-color: #2a5a3a; color: #a6e3a1;}
+                50% {background-color: #3d7; color: #000;}
+                to {background-color: #2a5a3a; color: #a6e3a1;}
+            }
+            #note-banner-container a {
+                background-color: #2d2d44;
+                border-color: #585b70;
+            }
+            #note-banner-container a[href]:hover {
+                background-color: #3a3a55;
+            }
+            .donate-show #donate-img {
+                border-color: #45475a;
+            }
+            label[for=show-advanced], .advanced:not(.warning) {
+                background-color: rgba(100, 140, 255, .12);
+            }
+            select, input, button {
+                background-color: #2a2a3e;
+                color: #cdd6f4;
+                border: 1px solid #45475a;
+            }
+            button {
+                cursor: pointer;
+                padding: .2em .6em;
+                border-radius: 3px;
+            }
+            button:hover {
+                filter: brightness(1.15);
+            }
+        }
     </style>
 </head>
 <body>

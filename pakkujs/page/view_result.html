@@ -6,10 +6,22 @@
         <style>
             fieldset {
                 min-inline-size: inherit;
+                border: 1px solid #ccc;
+                background-color: transparent;
             }
             pre {
                 font-family: Consolas, Courier, '微软雅黑', 'Microsoft Yahei', '宋体', monospace;
                 word-break: break-all;
+            }
+            @media (prefers-color-scheme: dark) {
+                body {
+                    background-color: #1e1e2e;
+                    color: #cdd6f4;
+                }
+                fieldset {
+                    border-color: #45475a;
+                    background-color: #2a2a3e;
+                }
             }
         </style>
     </head>

@@ -4,6 +4,10 @@
         <meta charset="utf-8">
         <title>pakku :: 报告问题</title>
         <style>
+            body {
+                background-color: #fff;
+                color: #000;
+            }
             #debug-box, #debug-box pre {
                 font-family: Consolas, Courier, monospace;
             }
@@ -16,6 +20,16 @@
                 line-height: .5em;
                 padding: .5em;
                 overflow-x: hidden;
+            }
+            @media (prefers-color-scheme: dark) {
+                body {
+                    background-color: #1e1e2e;
+                    color: #cdd6f4;
+                }
+                #debug-box {
+                    border-color: #89b4fa;
+                    background-color: #2d4a5a;
+                }
             }
         </style>
     </head>

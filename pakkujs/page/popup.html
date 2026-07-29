@@ -152,6 +152,55 @@
         .command-link {
             cursor: pointer;
         }
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #1e1e2e;
+                color: #cdd6f4;
+            }
+            a[data-options-link]::after {
+                color: #585b70;
+            }
+            kbd {
+                color: #cdd6f4;
+                background-color: #2a2a3e;
+                border-color: #45475a;
+                border-bottom-color: #585b70;
+                box-shadow: inset 0 -1px 0 #585b70;
+            }
+            #switch {
+                border-color: #cdd6f4;
+            }
+            #switch.on {
+                background-color: #2a5a3a;
+            }
+            #switch.off {
+                background-color: #2a2a3e;
+            }
+            tr:hover {
+                background-color: #2a2a3e;
+            }
+            #result tr.first-item td {
+                border-top-color: #45475a;
+            }
+            #exception {
+                background-color: #5a2a2a;
+            }
+            .status-header-combined.first-item td:first-child:after {
+                color: #a6e3a1;
+            }
+            .status-header-deleted.first-item td:first-child::after {
+                color: #f38ba8;
+            }
+            .status-header-ignored.first-item td:first-child::after {
+                color: #a6adc8;
+            }
+            .status-header-modified.first-item td:first-child::after {
+                color: #89b4fa;
+            }
+            .status-header-info.first-item td:first-child::after {
+                color: #cdd6f4;
+            }
+        }
     </style>
 </head>
 <body>

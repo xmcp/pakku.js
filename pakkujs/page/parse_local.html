@@ -5,14 +5,33 @@
     <title>pakku :: 处理本地弹幕</title>
     <style>
         body {
+            background-color: #fff;
+            color: #000;
             transition: background-color .15s ease-out, opacity .15s ease-out;
         }
         .dragged {
             background-color: #bbf;
             opacity: .15;
         }
+        fieldset {
+            border: 1px solid #ccc;
+            background-color: transparent;
+        }
         #sandbox {
             display: none;
+        }
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #1e1e2e;
+                color: #cdd6f4;
+            }
+            .dragged {
+                background-color: #2a3a6a;
+            }
+            fieldset {
+                border-color: #45475a;
+                background-color: #2a2a3e;
+            }
         }
     </style>
 </head>

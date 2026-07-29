@@ -8,6 +8,9 @@
                 width: 100%;
                 box-sizing: border-box;
                 height: 400px;
+                background-color: #fff;
+                color: #000;
+                border: 1px solid #ccc;
             }
             .warning {
                 color: red;
@@ -22,6 +25,20 @@
             }
             #sandbox {
                 display: none;
+            }
+            @media (prefers-color-scheme: dark) {
+                body {
+                    background-color: #1e1e2e;
+                    color: #cdd6f4;
+                }
+                textarea {
+                    background-color: #2a2a3e;
+                    color: #cdd6f4;
+                    border-color: #45475a;
+                }
+                .warning {
+                    color: #f38ba8;
+                }
             }
         </style>
     </head>
