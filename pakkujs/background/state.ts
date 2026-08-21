@@ -1,4 +1,5 @@
 import {MessageStats, Stats, AnyObject} from "../core/types";
+import {get_config} from './config';
 
 // https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/session#browser_compatibility
 // https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/StorageArea/setAccessLevel#browser_compatibility
@@ -34,7 +35,14 @@ export async function init_state(): Promise<boolean> {
         if(store.setAccessLevel)
             await store.setAccessLevel({accessLevel: 'TRUSTED_AND_UNTRUSTED_CONTEXTS'});
 
-        await store.set(DEFAULT_STATE);
+        let default_switch = DEFAULT_STATE.GLOBAL_SWITCH;
+        try {
+            default_switch = (await get_config()).DEFAULT_GLOBAL_SWITCH;
+        } catch(e) {
+            console.error('pakku state: cannot read config, fallback to default', e);
+        }
+
+        await store.set({...DEFAULT_STATE, GLOBAL_SWITCH: default_switch});
         return true;
     }
     return false;

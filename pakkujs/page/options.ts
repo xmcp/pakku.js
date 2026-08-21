@@ -384,6 +384,7 @@ function loadconfig() {
     id('popup-badge').value = config.POPUP_BADGE;
     id('combine-threads').value = config.COMBINE_THREADS;
     id('read-player-blacklist').checked = config.READ_PLAYER_BLACKLIST;
+    id('default-global-switch').checked = config.DEFAULT_GLOBAL_SWITCH;
 
     // advanced options
     if(id('show-advanced').checked) document.body.classList.add('i-am-advanced');
@@ -602,6 +603,7 @@ function update(this: HTMLInputElement) {
     config.POPUP_BADGE = id('popup-badge').value;
     config.COMBINE_THREADS = safe_int(id('combine-threads').value, 0, null, DEFAULT_CONFIG.COMBINE_THREADS);
     config.READ_PLAYER_BLACKLIST = id('read-player-blacklist').checked;
+    config.DEFAULT_GLOBAL_SWITCH = id('default-global-switch').checked;
 
     if(this.id === 'break-update') {
         if(this.checked)
@@ -629,7 +631,7 @@ for(let elem of [
     // 实验室
     'break-update', 'takeover-aijudge', 'scroll-threshold',
     // 其他
-    'popup-badge', 'combine-threads', 'read-player-blacklist',
+    'popup-badge', 'combine-threads', 'read-player-blacklist', 'default-global-switch',
 ]) {
     id(elem).addEventListener('change', update);
 }

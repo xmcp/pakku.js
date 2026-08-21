@@ -53,6 +53,7 @@ export const DEFAULT_CONFIG = {
     POPUP_BADGE: 'percent' as ('percent' | 'count' | 'dispval' | 'off'),
     COMBINE_THREADS: 3,
     READ_PLAYER_BLACKLIST: true,
+    DEFAULT_GLOBAL_SWITCH: true,
 }
 
 const UPDATE_TS_OFFSET = 1e13;
